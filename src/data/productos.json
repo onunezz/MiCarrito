@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Camara Instantánea",
+    "precio": 85000,
+    "stock": 15,
+    "descripcion": "La cámara instantánea INSTAX MINI 12™ súper burbujeante está llena de alegría, creatividad y color. Esta icónica cámara instantánea no solo está disponible en cinco tonos súper lindos y atractivos: azul pastel, verde menta, rosa flor, morado lila y blanco arcilla, sino que está completamente cargada con modos y controles fáciles de usar. Diseñada para mantenerse al día con la vida, la cámara instantánea INSTAX MINI 12™ está lista para funcionar con un simple giro de la lente. Gira de nuevo y estarás en modo Close-up, perfecto para selfies. Combinado con el espejo selfie perfectamente posicionado, control de flash automático y fotos instantáneas INSTAX MINI, la cámara instantánea INSTAX MINI 12 es un selfie extraordinario.",
+    "imagen": "/images/CamaraInstantanea.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Camara Nikon",
+    "precio": 97500,
+    "stock": 20,
+    "descripcion": "Destaca entre la multitud con fotos y videos tan impresionantes que te inspirarán a seguir disparando y aprendiendo. Fuera de la caja, puede dejar las cosas a la cámara e inmediatamente comenzar a tomar excelentes fotos y videos sin la curva de aprendizaje. A medida que se desarrollan sus habilidades, la D5600 ofrece mucho espacio para crecer con una calidad de imagen excepcional, controles intuitivos y potentes herramientas para superar los límites de su creatividad hasta donde se doblen.",
+    "imagen": "/images/CamaraNikon.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor Curvo",
+    "precio": 110000,
+    "stock": 5,
+    "descripcion": "Monitor Curvo para Computadora 2800R: El monitor curvo de 24 pulgadas ZZA ofrece una experiencia visual revolucionaria con una curvatura de pantalla líder de 2800R, un amplio ángulo de visión de 178°, ya que las imágenes parecen envolverse a tu alrededor para una experiencia de inmersión en profundidad.",
+    "imagen": "/images/MonitorCurvo.jpg"
+  }
+]

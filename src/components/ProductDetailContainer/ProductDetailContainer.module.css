@@ -1,0 +1,86 @@
+.detalleContainer {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 5rem;
+  flex-grow: 1;
+  margin-top: 9rem;
+}
+
+.detalleContainer img {
+  width: 500px;
+  height: auto;
+}
+
+.btnVolver {
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  margin: 1rem 0 0 4rem;
+
+  padding: 0.5rem;
+  width: 10%;
+  background-color: blue;
+
+  font-size: medium;
+  font-weight: 800;
+  color: white;
+  text-wrap: wrap;
+  text-decoration: none;
+
+  border: 2px solid lightblue;
+  border-radius: 0.5rem;
+}
+
+.textContent {
+  display: flex;
+  flex-flow: column wrap;
+  align-content: flex-start;
+  text-align: left;
+  max-width: 500px;
+  margin-bottom: 50px;
+}
+
+.textContent h1 {
+  margin: 2rem 0 1rem 0;
+}
+
+@media (max-width: 480px) {
+  h1 {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .detalleContainer {
+    margin-top: 2rem;
+    gap: 2rem;
+  }
+
+  .btnVolver {
+    width: 50%;
+    margin: 1rem 0 0 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .btnVolver {
+    width: 50%;
+    margin: 1rem 0 0 0;
+  }
+
+  .detalleContainer {
+    margin-top: 2rem;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 1090px) {
+  .contenedor {
+    margin-top: 2rem;
+    gap: 2rem;
+  }
+}

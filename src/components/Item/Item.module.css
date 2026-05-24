@@ -1,0 +1,93 @@
+.item {
+  width: 350px;
+  background: white;
+  padding: 0.4em;
+  border-radius: 6px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.acciones {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btnCarrito {
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+
+  padding: 0.5rem;
+  width: 100%;
+  background-color: purple;
+
+  font-size: medium;
+  font-weight: 800;
+  color: white;
+  text-wrap: nowrap;
+
+  border: 2px solid hsla(262, 83%, 58%, 0.5);
+  border-radius: 0.5rem;
+}
+
+.btnFav {
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+
+  padding: 0.5rem;
+  width: 25%;
+  background-color: white;
+
+  font-size: medium;
+  font-weight: 800;
+  color: var(--light);
+  text-wrap: nowrap;
+
+  border: 2px solid hsl(42, 68%, 57%);
+  border-radius: 0.5rem;
+}
+
+.btnVerMas {
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+
+  padding: 0.5rem;
+  width: 25%;
+  background-color: blue;
+
+  font-size: medium;
+  font-weight: 800;
+  color: white;
+  text-wrap: nowrap;
+  text-decoration: none;
+
+  border: 2px solid lightblue;
+  border-radius: 0.5rem;
+}
+
+@media only screen and (max-width: 768px) {
+  .item {
+    width: calc(50% - 20px);
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .item {
+    width: calc(100% - 20px);
+  }
+}

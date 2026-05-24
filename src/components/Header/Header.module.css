@@ -1,0 +1,114 @@
+.header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #1b3039;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  color: white;
+  position: relative;
+}
+
+.header h1 {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.lineOpen:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+.lineOpen:nth-child(2) {
+  opacity: 0;
+}
+.lineOpen:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+.nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #fff;
+  padding: 0 20px;
+  display: inline-block;
+  text-wrap: nowrap;
+  transition: transform 0.2s ease;
+}
+
+.nav a:hover {
+  transform: scale(1.05);
+}
+
+.btn {
+  position: absolute;
+  right: 20px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hamburger {
+  display: none;
+}
+
+.btn:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .header {
+    justify-content: space-between;
+    z-index: 100;
+  }
+
+  .nav {
+    display: none; /* Se oculta por defecto */
+    flex-direction: column;
+    position: absolute;
+    top: 56px; /* Justo debajo del header */
+    left: 0;
+    width: 100%;
+    background-color: #1b3039;
+    padding: 30px 0;
+    gap: 25px;
+    transform: none; /* Quitamos el centrado de desktop */
+    left: 0;
+  }
+
+  .nav a:hover {
+    transform: scale(1.01);
+  }
+
+  .navVisible {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 100;
+  }
+
+  .hamburger span {
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    transition: all 0.3s ease;
+  }
+
+  .btn {
+    display: none;
+  }
+}

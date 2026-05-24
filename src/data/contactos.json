@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Rodrigo Mannés",
+    "email": "rodri@micarrito.com",
+    "imagen": "/images/rTkJ7v-man-png-image.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Alberto Funes",
+    "email": "funesa@micarrito.com",
+    "imagen": "/images/pngwing.com.png"
+  },
+  {
+    "id": 3,
+    "nombre": "Micaela Mena",
+    "email": "micam@micarrito.com",
+    "imagen": "/images/pngegg.png"
+  }
+]

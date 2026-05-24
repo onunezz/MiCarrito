@@ -1,0 +1,18 @@
+.lista {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  list-style: none;
+}
+
+.item {
+  flex: 0 0 calc(20% - 16px);
+  max-width: calc(20% - 16px);
+  text-align: center;
+  box-sizing: border-box;
+  border: 2px solid;
+  border-color: blueviolet;
+  border-radius: 8px;
+}

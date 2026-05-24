@@ -1,0 +1,12 @@
+h1 {
+  text-align: left;
+  margin-left: 4rem;
+}
+
+.productos {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 186px);
+}
